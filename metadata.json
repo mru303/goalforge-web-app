@@ -1,0 +1,6 @@
+{
+  "name": "GoalForge",
+  "description": "An AI-powered Goal & Habit Tracking application that helps users set long-term goals, break them into milestones, build habits, and see smart insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
